@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Sembunyikan cursor bawaan di Desktop, tapi biarkan di Mobile */
+@media (min-width: 768px) {
+  .cursor-none, 
+  .cursor-none a, 
+  .cursor-none button,
+  .cursor-none input {
+    cursor: none !important;
+  }
+  *, *::before, *::after {
+    cursor: none !important;
+  }
+}
